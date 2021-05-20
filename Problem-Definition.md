@@ -30,3 +30,8 @@
 |3.|Number of tunes to be played by bot|Good to listen more tunes played by bot|
 |4.|Material to be used|Material used should not be rough and it's good to have minimum number of holes or cracks in it|
 |5.|Controlling the bot by|remote|
+
+
+##1.3 Identifying Client's Objectives
+_Step 1: Prepare a list of design objectives_
+                   Table 3: Objectives identified
