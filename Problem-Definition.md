@@ -33,7 +33,12 @@
 
 
 ## 1.3 Identifying Client's Objectives
-_Step 1: Prepare a list of design objectives_
+# _Step 1: Prepare a list of design objectives_
                   Table 3: Objectives identified
-
+|SI.No.|Objectives|
+|------|----------|
+|1.|The bot should be Portable|
+|2.|The bot should be user friendly with smooth surface and without any sharp edges|
+|3.|The bot should work on Rechargable cells|
+|4.|The bot must not carry Xylophone|
                    
