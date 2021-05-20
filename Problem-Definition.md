@@ -13,7 +13,7 @@
 |6.|Should the bot work on electricity basis or cells?|Rechargable cells|Objective|
 |7.|What should be the size of the bot?|2feet*2feet*2feet|Constraint
 |8.|Should the bot be easily dismantled?|Yes, the bot should be easily dismantled which helps in doing minute corrections if needed.|Function|
-|9.|Should the bot be installed with any special features other than music ?|Blinking |multiple LED lights while performing.|Function|
+|9.|Should the bot be installed with any special features other than music ?|Blinking multiple LED lights while performing.|Function|
 |10.|What should be the dimensions of the Xylophone?|Width - 2.5cm to 4.6cm  Thickness - 1.5cm to 2.5cm    Length - 13.5cm to 38cm|Constaint|
 |11.|Should the robot give a alert message when a music/tune is about to get over ?|Yes|Function|
 |12.|How many tunes should the bot be able to perform?|At leats 2 to 3 tunes.|Constraint|
