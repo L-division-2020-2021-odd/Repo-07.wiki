@@ -25,8 +25,8 @@
                   Table 2: Observation from a literature survey
 |SI.No.|Observation from survey|Requirements|
 |------|-----------------------|------------|
-|1.|Weight of machine|It should be easily movable so the weight should be as less as possible|
+|1.|Weight of machine|Bot should be easily movable so the weight should be as less as possible|
 |2.|Cost|Bot should be built with minimum budget|
-|3.|Nunber of tunes to be played by bot|Good to listen more tunes by bot|
+|3.|Number of tunes to be played by bot|Good to listen more tunes played by bot|
 |4.|Material to be used|Material used should not be rough and it's good to have minimum number of holes or cracks in it|
 |5.|Controlling the bot by|remote|
