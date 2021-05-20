@@ -32,6 +32,6 @@
 |5.|Controlling the bot by|remote|
 
 
-##1.3 Identifying Client's Objectives
+## 1.3 Identifying Client's Objectives
 _Step 1: Prepare a list of design objectives_
                    Table 3: Objectives identified
