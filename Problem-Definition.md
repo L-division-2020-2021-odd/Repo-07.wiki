@@ -21,4 +21,13 @@
 |14.|How would you like to control the robot ?|Remote|Function|
 
 
-
+## 1.2 Basic Survey and requirements
+                  Table 2: Observation from a literature survey
+|SI.No.|Observation from survey|Requirements|
+|------|-----------------------|------------|
+|1.|Weight of machine||
+|2.|No. of operations||
+|3.|Cost||
+|4.|Nunber of tunes to be played by bot||
+|5.|Material to be used||
+|6.|Controlling the bot by|remote|
