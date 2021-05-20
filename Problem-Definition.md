@@ -1,0 +1,24 @@
+# NEED STATEMENT :
+ A School is interested to showcase the beauty of music to their children, so they came up with an idea of developing a robot which plays different kinds of tunes assigned to it. So, that the children develop interest in the music.
+
+## 1.1 Question and Answer
+                     Table 1: Questions and answers
+|Sl no.|Questions|Answer|Objectives/Constraints/Functions|
+|------|---------|------|--------------------------------|
+|1.|What should be the cost of the robot?|Less then 3k|Constraint|N
+|2.|What should be the maximum weight of bot?|About 3 to 4 kg|Constraint|
+|3.|Will you be placing bot in one place or  should it be easy to move it from one place to another ?|Portable|Objective|
+|4.|How long should the bot play the music?|Minimum 3 minutes|Constraint|
+|5.|Do you need any specific requirement for the bot as children will be using it ?|Yes, the bot should be user friendly with smooth surface and without any sharp edges|Objective|
+|6.|Should the bot work on electricity basis or cells?|Rechargable cells|Objective|
+|7.|What should be the size of the bot?|2feet*2feet*2feet|Constraint
+|8.|Should the bot be easily dismantled?|Yes, the bot should be easily dismantled which helps in doing minute corrections if needed.|Function|
+|9.|Should the bot be installed with any special features other than music ?|Blinking |multiple LED lights while performing.|Function|
+|10.|What should be the dimensions of the Xylophone?|Width - 2.5cm to 4.6cm  Thickness - 1.5cm to 2.5cm    Length - 13.5cm to 38cm|Constaint|
+|11.|Should the robot give a alert message when a music/tune is about to get over ?|Yes|Function|
+|12.|How many tunes should the bot be able to perform?|At leats 2 to 3 tunes.|Constraint|
+|13.|Should the bot must carry the xylophone ?|No|Objective|
+|14.|How would you like to control the robot ?|Remote|Function|
+
+
+
