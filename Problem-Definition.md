@@ -47,5 +47,4 @@ Design a portable bot which must user friendly with no sharp edges and the bot m
 # Identify the constraints
                     Table 4 :Identify the constraints
  |SI.NO.|constraints|
- |
- |
+ |------|-----------|
