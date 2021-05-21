@@ -41,5 +41,6 @@
 |2.|The bot should be user friendly with smooth surface and without any sharp edges|
 |3.|The bot should work on Rechargable cells|
 |4.|The bot must not carry Xylophone|
- | amit | boss |
-|------|------|
+ 
+##Problem definition version 1.1:-
+###Desgin a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
