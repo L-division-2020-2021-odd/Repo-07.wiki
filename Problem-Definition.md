@@ -35,7 +35,7 @@
 ## 1.3 Identifying Client's Objectives
 ### _Step 1: Prepare a list of design objectives_
                   Table 3: Objectives identified
-|SI.No.|Objectives|
+|Sl.No.|Objectives|
 |------|----------|
 |1.|The bot should be Portable|
 |2.|The bot should be user friendly with smooth surface and without any sharp edges|
@@ -47,7 +47,7 @@ Design a portable bot which must user friendly with no sharp edges and the bot m
 ## 1.4 Identify the constraints
 ### Step 1: Prepare a list of design constraints
                   Table 4 :Identify the constraints
- |SI.NO.|Constraints|
+ |Sl.NO.|Constraints|
  |------|-----------|
  |1.|The cost must not exceed three thousand|
  |2.|The maximum weight must not exceed three to four kilogram|
@@ -55,3 +55,19 @@ Design a portable bot which must user friendly with no sharp edges and the bot m
  |4.|The total size of the bot be 2feet*2feet*2feet|
  |5.|Deminisions of the bot be Width- 2.5cm to 4.6cm Thickness- 1.5cm to 2.5cm Length- 13.5cm to 38cm|
  |6.|The bot must be able to play at least two to three tunes|
+
+## Problem definition version 1.2:-
+Design a portable, user friendly bot with rechargeable battery without carrying the xylophone. The bot should weigh maximum up to 4kg with size of 2ft*2ft*2ft without any  sharp edges playing two to three tunes for around three minutes. The xylophone should be of width- 2.5cm to 4.6cm Thickness- 1.5cm to 2.5cm Length- 13.5cm to 38cm and the overall cost range must not exceed three thousand.
+### Step 1: Prepare a list of design functions
+                 Table 5 :Identify the functions
+ |Sl.NO.|functions|
+ |------|-----------|
+ |1.|Play xylophone|
+ |2.|Blinking multiple LED lights while performing|
+ |3.|Give an alert message when music/tune is about to get over|
+ |4.|Select the tune|
+ |5.|Play  music|
+
+## Problem definition version 1.3:-
+Design a portable, user friendly bot with rechargeable battery playing music with xylophone as a musical instrument without carrying it and blinking LED lights while performing. The bot should weigh maximum up to 4kg with size of 2ft*2ft*2ft without any sharp edges, playing two to three tunes for around three minutes and giving an alert message when the music is about to get over. The xylophone should be of width- 2.5cm to 4.6cm Thickness- 1.5cm to 2.5cm Length- 13.5cm to 38cm.There should be an option for user to select and play the tune. The overall range of cost must not exceed three thousand.
+  
