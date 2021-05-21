@@ -41,4 +41,5 @@
 |2.|The bot should be user friendly with smooth surface and without any sharp edges|
 |3.|The bot should work on Rechargable cells|
 |4.|The bot must not carry Xylophone|
-                   
+ | amit | boss |
+|------|------|
