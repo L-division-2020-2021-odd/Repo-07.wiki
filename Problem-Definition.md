@@ -39,8 +39,10 @@
 |------|----------|
 |1.|The bot should be Portable|
 |2.|The bot should be user friendly with smooth surface and without any sharp edges|
-|3.|The bot should work on Rechargable cells|
+|3.|The bot should work on Rechargeable cells|
 |4.|The bot must not carry Xylophone|
  
 ## Problem definition version 1.1:-
-Desgin a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
+Design a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
+# Identify the constraints
+                             Table 4 :Identify the constraints
