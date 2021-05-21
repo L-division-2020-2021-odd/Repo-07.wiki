@@ -43,4 +43,4 @@
 |4.|The bot must not carry Xylophone|
  
 ## Problem definition version 1.1:-
-### Desgin a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
+Desgin a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
