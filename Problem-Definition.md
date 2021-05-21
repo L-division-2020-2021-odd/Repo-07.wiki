@@ -48,3 +48,9 @@ Design a portable bot which must user friendly with no sharp edges and the bot m
                     Table 4 :Identify the constraints
  |SI.NO.|constraints|
  |------|-----------|
+ |1.|The cost must not exceed three thousand|
+ |2.|The maximum weight must not exceed three to four kilogram|
+ |3.|The bot must play the music for at least three minutes|
+ |4.|The total size of the bot be 2feet*2feet*2feet|
+ |5.|Deminisions of the bot be Width- 2.5cm to 4.6cm Thickness- 1.5cm to 2.5cm Length- 13.5cm to 38cm|
+ |6.|The bot must be able to play at least two to three tunes|
