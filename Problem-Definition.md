@@ -45,7 +45,7 @@
 ## Problem definition version 1.1:-
 Design a portable bot which must user friendly with no sharp edges and the bot must not be carrying the xylophone and with the rechargeable battery. 
 ## 1.4 Identify the constraints
-### Step 1: Prepare a list of design constraints
+### _Step 1: Prepare a list of design constraints_
                   Table 4 :Identify the constraints
  |Sl.NO.|Constraints|
  |------|-----------|
