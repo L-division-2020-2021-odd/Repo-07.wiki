@@ -58,7 +58,7 @@ Design a portable bot which must user friendly with no sharp edges and the bot m
 
 ## Problem definition version 1.2:-
 Design a portable, user friendly bot with rechargeable battery without carrying the xylophone. The bot should weigh maximum up to 4kg with size of 2ft*2ft*2ft without any  sharp edges playing two to three tunes for around three minutes. The xylophone should be of width- 2.5cm to 4.6cm Thickness- 1.5cm to 2.5cm Length- 13.5cm to 38cm and the overall cost range must not exceed three thousand.
-### Step 1: Prepare a list of design functions
+### _Step 1: Prepare a list of design functions_
                  Table 5 :Identify the functions
  |Sl.NO.|functions|
  |------|-----------|
