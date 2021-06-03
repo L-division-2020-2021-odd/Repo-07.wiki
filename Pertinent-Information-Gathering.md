@@ -1,5 +1,72 @@
+# MUSICAL BOT FOR PLAYING A XYLOPHONE :
+
 # What is Musical Bot?
 
-Music is all around us, and the soundscapes created by its notes and tones can even change our behavior. Music has long been an essential human art form, central to our cultural activities and social development. With recent developments in artificial intelligence and automation in machines, robots are advancing into previously unexplored industries such as music, entertainment and education. Robots are been made capable of playing musics, which are bringing happiness in humans. As the bot can be made to play any song with help of instruments which we humans want to listen, just by giving signals via remote or pressing buttons. Because of this new-innovative idea Musical Bot came into reality.
+Music is all around us, and the soundscapes created by its notes and tones can even change our behavior. Music has long been an essential human art form, central to our cultural activities and social development. With recent developments in artificial intelligence and automation in machines, robots are advancing into previously unexplored industries such as music, entertainment and education. Robots are been made capable of playing music's, which are bringing happiness in humans. As the bot can be made to play any song with help of instruments which we humans want to listen, just by giving signals via remote or pressing buttons. Because of this new-innovative idea Musical Bot came into reality.
+
+#  NEED STATEMENT :
+ A School is interested to showcase the beauty of music to their children, so they came up with an idea of developing a robot which plays different kinds of tunes assigned to it. So, that the children develop interest in the music.
+
+## The existing solutions for musical bot for playing a xylophone are : 
+
+### 1.**Dash Robot** :
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXi_NruNRZ3Sd0tU_ouz653jE1UjxNc18arA&usqp=CAU)
+
+* Dash robot is an mini bot that plays the xylophone using only one arm.
+* It is controlled by an mobile application.
+* It is portable and user-friendly.
+* It runs on batteries.
+
+### 2.**Phantom robot** :
+
+![](https://i.ytimg.com/vi/CPC3ZSSD6hQ/maxresdefault.jpg)
+
+* Phantom robot is a complex bot that uses many complex circuits to play a xylophone.
+* It is controlled via laptop.
+
+### 3.**LEGO EV3 robot**:
+
+![](https://i.ytimg.com/vi/-FYDRMKozoc/hqdefault.jpg)
+
+* LEGO EV3 bot is a very user friendly bot.
+* It is portable.
+* it is controlled via remote.
+
+## The DIY solutions for this project are : 
+
+### 1.
+
+![](https://c8.alamy.com/comp/2BKRDPB/robot-playing-on-colorful-xylophone-at-technology-exhibition-future-and-robotic-concept-2BKRDPB.jpg)
+
+* This is a very special robot that uses conveyer belt to reach multiple xylophone blocks to hit them and produce a musical tune.
+* This bot can also be decorated according to the user's will.
+* This bot is portable and user friendly.
+* This bot is contains various ARDUINO UNO circuits.
+
+### 2.
+
+![](https://www.roboticgizmos.com/wp-content/uploads/2016/08/11/Robotic-Xylophone-Player-1280x720.jpg)
+
+* This bot uses industrial SCARA arm to produce various musical tunes.
+* This bot is not portable.
+* This bot requires large amount of electricity to run.
+
+### 3.**SHIMON robot**
+
+![](https://assets.newatlas.com/dims4/default/fba68e5/2147483647/strip/true/crop/1886x1257+337+0/resize/1200x800!/quality/90/?url=http%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2F47%2F14%2F4276bda44b108afc6c65a4015c6d%2Fshimon-sings-1.png)
+
+* This bot uses various electricity powered solenoid arms to play various musical tunes.
+* This bot uses immense amount of electricity to work.
+  
+
+
+
+
+
+
+
+
+
 
 
