@@ -59,7 +59,14 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 * This bot uses various electricity powered solenoid arms to play various musical tunes.
 * This bot uses immense amount of electricity to work.
   
+REFERRED LINKs:
 
+
+
+
+List out each components with details you have found out(details can include working principle, constructions and interaction aspects):
+|Sr no.|Components|Mechanism|Links|
+|------|----------|---------|-----|
 
 
 
