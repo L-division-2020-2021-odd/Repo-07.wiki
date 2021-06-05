@@ -12,4 +12,12 @@
 |7.|Blink led as long as music plays|
 |8.|Accept tunes|
 
-![](C:\Users\LENOVO\Pictures)
+## 1.2 Functions Tree:
+
+## Sub systems identified
+1. Xylophone playing unit
+2. Interacting unit
+3. Indication unit
+4. Casing unit.
+
+
