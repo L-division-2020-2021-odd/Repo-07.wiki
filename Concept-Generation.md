@@ -13,6 +13,7 @@
 |8.|Accept tunes|
 
 ## 1.2 Function Tree:
+![](https://user-images.githubusercontent.com/83570351/120893387-b86fda00-c630-11eb-94f0-bb6c0c5bc963.jpg)
 
 
 
