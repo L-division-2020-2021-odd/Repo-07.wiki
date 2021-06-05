@@ -28,7 +28,7 @@
 
 |Sr no.|Subfunction|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|-----------|------|------|------|------|
-|1|hold sticks|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhowtomechatronics.com%2Fprojects%2Fscara-robot-how-to-build-your-own-arduino-based-robot%2F&psig=AOvVaw0UQoKN5Rsf672yuzOf8MaK&ust=1623002147803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJiFs7eIgfECFQAAAAAdAAAAABAD)|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fin.pinterest.com%2Fpin%2F809662839234133657%2F&psig=AOvVaw0UQoKN5Rsf672yuzOf8MaK&ust=1623002147803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJiFs7eIgfECFQAAAAAdAAAAABAJ)|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.gridbots.com%2FrapiMov.html&psig=AOvVaw0UQoKN5Rsf672yuzOf8MaK&ust=1623002147803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJiFs7eIgfECFQAAAAAdAAAAABAP)|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Freprap.org%2Fforum%2Fread.php%3F185%2C291292&psig=AOvVaw0UQoKN5Rsf672yuzOf8MaK&ust=1623002147803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJiFs7eIgfECFQAAAAAdAAAAABAV)|
+|1|hold sticks|
 |2|move sticks horizontally and up and down|
 |3|Identify length of xylophone|
 |4|Display tunes| 
