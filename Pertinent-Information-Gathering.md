@@ -69,12 +69,12 @@ List out each components with details you have found out(details can include wor
 |------|----------|---------|-----|
 |1.|arms using solenoid|To hold sticks|https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450
 |2.|DC Motors|To move sticks horizontally|https://ae01.alicdn.com/kf/HTB1pHvNKpXXXXX4XVXXq6xXFXXXa/5Pcs-High-Speed-DC-3-6V-Mini-Miniature-Motor-For-Remote-Control-RC-Toy-Car-Robot.jpg
-|3.|Ultrasonic sensor|To identify length of xylophone|
-|4.|LCD screen|Display tunes|
-|5.|Manual switch can be used to start and stop|Start & Stop playing| 
-|6.|LED lights|Alert user on tune completition|
-|7.|using ARDUINO circuit|Blink led as long as music plays|
-|8.|Digital keypad|Accept tunes|
+|3.|Ultrasonic sensor|To identify length of xylophone|https://microcontrollerslab.com/wp-content/uploads/2014/12/HC-SR04-Ultrasonic-Sensor-Pinout-diagram.jpg
+|4.|LCD screen|Display tunes|https://www.roboelements.com/wp-content/uploads/2019/01/16x2-LCD-Display-Pin-Description.jpg
+|5.|Manual switch can be used to start and stop|Start & Stop playing| https://electricscooterparts.com/images/switches/SWT-128.jpg
+|6.|LED lights|Alert user on tune completition|https://www.pcboard.ca/image/cache/catalog/products/leds/5mm_leds/frosted-leds-red-green-blue-yellow-white-800x800.jpg
+|7.|using ARDUINO circuit|Blink led as long as music plays|https://in.element14.com/productimages/large/en_GB/GEA000066-40.jpg
+|8.|Digital keypad|Accept tunes|https://images-na.ssl-images-amazon.com/images/I/61qCs3Mok6L._SY355_.jpg
 
 
 
