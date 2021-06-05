@@ -14,7 +14,7 @@
 
 
 
-1.2 FUNCTION TREE :
+## 1.2 FUNCTION TREE :
 
 
 ![](https://user-images.githubusercontent.com/83570351/120898376-3db2b900-c648-11eb-80c3-96bb8faafb8f.jpg)
