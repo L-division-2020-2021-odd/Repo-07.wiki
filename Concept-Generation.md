@@ -24,5 +24,9 @@
 4. Casing unit.
 
 ## Concept generation
-
+ ### Design 1 : 
 ![](https://user-images.githubusercontent.com/83570351/120899065-7607c680-c64b-11eb-8cff-cb723c4c4fee.jpeg)
+
+
+ ### Design 2 :
+![](https://user-images.githubusercontent.com/83570351/120899198-16f68180-c64c-11eb-881d-cf2e49730b7c.png)
