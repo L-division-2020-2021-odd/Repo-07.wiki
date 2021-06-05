@@ -67,12 +67,12 @@ REFERRED LINKs:
 List out each components with details you have found out(details can include working principle, constructions and interaction aspects):
 |Sr no.|Components|Mechanism|Links|
 |------|----------|---------|-----|
-|1.|arms using solenoid|to hold sticks|
-|2.|DC Motors|to move sticks horizontally|
+|1.|arms using solenoid|To hold sticks|
+|2.|DC Motors|To move sticks horizontally|
 |3.|Ultrasonic sensor|To identify length of xylophone|
 |4.|LCD screen|Display tunes|
 |5.|Manual switch can be used to start and stop|Start & Stop playing| 
-|6.|LED lights|alert user on tune completition|
+|6.|LED lights|Alert user on tune completition|
 |7.|using ARDUINO circuit|Blink led as long as music plays|
 |8.|Digital keypad|Accept tunes|
 
