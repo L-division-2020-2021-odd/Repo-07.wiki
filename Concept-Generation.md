@@ -23,7 +23,14 @@
 
 |Sr no.|Subfunction|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|-----------|------|------|------|------|
-
+|1|hold sticks
+|2|move sticks horizontally and up and down|
+|3|Identify length of xylophone|
+|4|Display tunes| 
+|5|Start & Stop playing|
+|6|alert user on tune completition| 
+|7|Blink led as long as music plays|
+|8| Accept tunes
 
 
 
