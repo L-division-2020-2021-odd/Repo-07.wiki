@@ -12,7 +12,11 @@
 |7.|Blink led as long as music plays|
 |8.|Accept tunes|
 
-## 1.2 Functions Tree:
+## 1.2 Function Tree:
+
+
+
+
 
 ## Sub systems identified
 1. Xylophone playing unit
