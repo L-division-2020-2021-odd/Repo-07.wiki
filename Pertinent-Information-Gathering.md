@@ -67,7 +67,7 @@ REFERRED LINKs:
 List out each components with details you have found out(details can include working principle, constructions and interaction aspects):
 |Sr no.|Components|Mechanism|Links|
 |------|----------|---------|-----|
-|1.|arms using solenoid|To hold sticks|[Link]([I'm an inline-style link](https://www.google.com))
+|1.|arms using solenoid|To hold sticks|https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450
 |2.|DC Motors|To move sticks horizontally|
 |3.|Ultrasonic sensor|To identify length of xylophone|
 |4.|LCD screen|Display tunes|
