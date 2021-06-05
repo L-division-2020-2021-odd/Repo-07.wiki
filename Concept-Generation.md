@@ -34,6 +34,6 @@ SANJANA
 ![](https://user-images.githubusercontent.com/83570351/120899198-16f68180-c64c-11eb-881d-cf2e49730b7c.png)
 
 
-### Design 3 :
+### Design 4 :
 VAISHNAVI
 ![](https://user-images.githubusercontent.com/83570351/120899385-1a3e3d00-c64d-11eb-9b56-4dc8d605c50a.png)
