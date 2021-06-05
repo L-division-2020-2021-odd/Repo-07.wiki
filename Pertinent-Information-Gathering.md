@@ -59,12 +59,16 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 * This bot uses various electricity powered solenoid arms to play various musical tunes.
 * This bot uses immense amount of electricity to work.
   
-REFERRED LINKs:
+### REFERRED LINKS :-
 
+1. https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXi_NruNRZ3Sd0tU_ouz653jE1UjxNc18arA&usqp=CAU
+2. https://i.ytimg.com/vi/CPC3ZSSD6hQ/maxresdefault.jpg
+3. https://i.ytimg.com/vi/-FYDRMKozoc/hqdefault.jpg
+4. https://c8.alamy.com/comp/2BKRDPB/robot-playing-on-colorful-xylophone-at-technology-exhibition-future-and-robotic-concept-2BKRDPB.jpg
+5. https://www.roboticgizmos.com/wp-content/uploads/2016/08/11/Robotic-Xylophone-Player-1280x720.jpg
+6. https://assets.newatlas.com/dims4/default/fba68e5/2147483647/strip/true/crop/1886x1257+337+0/resize/1200x800!/quality/90/?url=http%3A%2F%2Fnewatlas-brightspot.s3.amazonaws.com%2F47%2F14%2F4276bda44b108afc6c65a4015c6d%2Fshimon-sings-1.png
 
-
-
-List out each components with details you have found out(details can include working principle, constructions and interaction aspects):
+## List out each components with details you have found out(details can include working principle, constructions and interaction aspects):
 |Sr no.|Components|Mechanism|Links|
 |------|----------|---------|-----|
 |1.|arms using solenoid|To hold sticks|https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450
