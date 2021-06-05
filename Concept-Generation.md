@@ -28,14 +28,14 @@
 
 |Sr no.|Subfunction|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|-----------|------|------|------|------|
-|1|hold sticks|![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fhowtomechatronics.com%2Fprojects%2Fscara-robot-how-to-build-your-own-arduino-based-robot%2F&psig=AOvVaw3A8R_j5agYxtVdgUOVaUbJ&ust=1623000489576000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNipupKCgfECFQAAAAAdAAAAABAD)|
+|1|hold sticks|
 |2|move sticks horizontally and up and down|
 |3|Identify length of xylophone|
 |4|Display tunes| 
 |5|Start & Stop playing|
 |6|alert user on tune completition| 
 |7|Blink led as long as music plays|
-|8| Accept tunes
+|8| Accept tunes|
 
 
 
