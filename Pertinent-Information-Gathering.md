@@ -68,7 +68,7 @@ List out each components with details you have found out(details can include wor
 |Sr no.|Components|Mechanism|Links|
 |------|----------|---------|-----|
 |1.|arms using solenoid|To hold sticks|https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450
-|2.|DC Motors|To move sticks horizontally|
+|2.|DC Motors|To move sticks horizontally|https://ae01.alicdn.com/kf/HTB1pHvNKpXXXXX4XVXXq6xXFXXXa/5Pcs-High-Speed-DC-3-6V-Mini-Miniature-Motor-For-Remote-Control-RC-Toy-Car-Robot.jpg
 |3.|Ultrasonic sensor|To identify length of xylophone|
 |4.|LCD screen|Display tunes|
 |5.|Manual switch can be used to start and stop|Start & Stop playing| 
