@@ -80,35 +80,39 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 |7.|using ARDUINO circuit|Blink led as long as music plays|https://in.element14.com/productimages/large/en_GB/GEA000066-40.jpg
 |8.|Digital keypad|Accept tunes|https://images-na.ssl-images-amazon.com/images/I/61qCs3Mok6L._SY355_.jpg
 
-### Details about the components:
+## Details about the components:
 
 ## 1.Arm of bot using solenoid:
 ![](https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450)
   ### Used to hold the sticks and also used to hit the xylophone.
 
-
-### 2. Horizontal motion using Dc motor:
+## 2. Horizontal motion using Dc motor:
 ![](https://ae01.alicdn.com/kf/HTB1pHvNKpXXXXX4XVXXq6xXFXXXa/5Pcs-High-Speed-DC-3-6V-Mini-Miniature-Motor-For-Remote-Control-RC-Toy-Car-Robot.jpg)
+### Used to move the sticks horizontally.
 
-
-### 3.Ultrasonic sensors:
+## 3.Ultrasonic sensors:
 ![](https://microcontrollerslab.com/wp-content/uploads/2014/12/HC-SR04-Ultrasonic-Sensor-Pinout-diagram.jpg)
+Used to measure the length of the xylophone.
 
-### 4.LCD screen:
+## 4.LCD screen:
 ![](https://www.roboelements.com/wp-content/uploads/2019/01/16x2-LCD-Display-Pin-Description.jpg)
+### It is used to display the numbers of tunes.
 
-### 5.Switch to start and stop playing music:
+## 5.Switch to start and stop playing music:
 ![](https://electricscooterparts.com/images/switches/SWT-128.jpg)
+### Used to switch on and switch off the musical bot.
 
-### 6.LED lights to alert the user:
+## 6.LED lights to alert the user:
 ![](https://www.pcboard.ca/image/cache/catalog/products/leds/5mm_leds/frosted-leds-red-green-blue-yellow-white-800x800.jpg)
+### Used to show the battery status i.e. the LED will glow when the battery is about to get over.
 
-### 7.Arduino:
+## 7.Arduino:
 ![](https://5.imimg.com/data5/EN/IG/AV/SELLER-51769757/arduino-uno-board-500x500.jpg)
+### It is used to connect all the electronic items together.
 
-### 8.Digital keypad to give input:
+## 8.Digital keypad to give input:
 ![](https://images-na.ssl-images-amazon.com/images/I/61qCs3Mok6L._SY355_.jpg)
-
+### It is used by the user to select the tune he wants to play in the programed tunes.
 
 
 
