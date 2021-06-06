@@ -27,7 +27,7 @@
 ## Morphological Chart
 
 |Sr no.|Sub-function|Mean 1|Mean 2|Mean 3|Mean 4|
-|------|-----------|------|------|------|------|
+|------|------------|------|------|------|------|
 |1|hold sticks|![](https://howtomechatronics.com/wp-content/uploads/2020/10/SCARA-Robot-3D-Model.jpg)|![](https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450)|![](https://static.turbosquid.com/Preview/2015/09/04__06_33_24/0.jpg116518d7-a99f-4ce4-bb73-39f7d4577e5aLarge.jpg)|![](https://static.generation-robots.com/16585-large_default/niryo-ned-6-axis-robot-arm.jpg)|
 |2|move sticks horizontally and up and down|![](https://5.imimg.com/data5/RS/VZ/DS/SELLER-1089984/stepper-motor-500x500.jpg)|![](https://rodavigo.net/datos/fotos_categorias/95300-Kleinfoerderbaender-mit-innenliegendem-Antrieb.jpg)|![](https://5.imimg.com/data5/QL/OP/MY-46215300/dc-toy-motor-1-500x500-500x500.jpg)|
 |3|Identify length of xylophone|![](https://hackster.imgix.net/uploads/attachments/1110572/_yN0cJOpsQ9.blob?auto=compress%2Cformat&w=600&h=450&fit=min)|![](https://www.smart-prototyping.com/image/cache/data/2_components/sensors/101811%20GP2Y0A02YK0F/SHARP%202Y0A02%20F%2077-1-750x750.jpg)|![](https://cdn.sparkfun.com//assets/parts/1/1/8/4/9/14032-01.jpg)|![](https://cdn-shop.adafruit.com/1200x900/3978-00.jpg)|
