@@ -86,17 +86,17 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 ![](https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450)
   ### Used to hold the sticks and also used to hit the xylophone.
 
-## 2. Horizontal motion using Dc motor:
+## 2. Dc motor:
 ![](https://ae01.alicdn.com/kf/HTB1pHvNKpXXXXX4XVXXq6xXFXXXa/5Pcs-High-Speed-DC-3-6V-Mini-Miniature-Motor-For-Remote-Control-RC-Toy-Car-Robot.jpg)
-### Used to move the sticks horizontally.
+### DC motor is used for the horizontal motion of the sticks.
 
 ## 3.Ultrasonic sensors:
 ![](https://microcontrollerslab.com/wp-content/uploads/2014/12/HC-SR04-Ultrasonic-Sensor-Pinout-diagram.jpg)
-Used to measure the length of the xylophone.
+### Used for measuring the length of the xylophone.
 
 ## 4.LCD screen:
 ![](https://www.roboelements.com/wp-content/uploads/2019/01/16x2-LCD-Display-Pin-Description.jpg)
-### It is used to display the numbers of tunes.
+### It is used to display the programed tunes in the bot.
 
 ## 5.Switch to start and stop playing music:
 ![](https://electricscooterparts.com/images/switches/SWT-128.jpg)
@@ -112,7 +112,7 @@ Used to measure the length of the xylophone.
 
 ## 8.Digital keypad to give input:
 ![](https://images-na.ssl-images-amazon.com/images/I/61qCs3Mok6L._SY355_.jpg)
-### It is used by the user to select the tune he wants to play in the programed tunes.
+### It is used to select the tune he wants to play in the programed tunes.
 
 
 
