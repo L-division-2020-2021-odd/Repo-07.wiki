@@ -19,9 +19,6 @@
 
 ![](https://user-images.githubusercontent.com/83570351/120898376-3db2b900-c648-11eb-80c3-96bb8faafb8f.jpg)
 
-## 1.3 Function cluster :
-
-![](https://user-images.githubusercontent.com/83570351/120900088-a1d97b00-c650-11eb-9ddb-a7bd222720e8.png)
 
 
 ## Morphological Chart
