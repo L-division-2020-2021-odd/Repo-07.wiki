@@ -117,6 +117,15 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 |Sr.no|Components|Cost|
 |-----|----------|----|
 |1|Solenoid|500|
+|2|DC motor|150|
+|3|Ultra sonic sensor|299|
+|4|LCD display|200|
+|5|Manual switch|25|
+|6|LED lights|50|
+|7|Arduino|499|
+|8|Digital keypad|200|
+|9|Xylophone|500|
+||Total cost|2,423|
 
 
 
