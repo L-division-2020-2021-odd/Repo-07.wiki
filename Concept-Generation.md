@@ -28,14 +28,14 @@
 
 |Sr no.|Subfunction|Mean 1|Mean 2|Mean 3|Mean 4|
 |------|-----------|------|------|------|------|
-|1|hold sticks|
-|2|move sticks horizontally and up and down|
-|3|Identify length of xylophone|
-|4|Display tunes| 
-|5|Start & Stop playing|
-|6|alert user on tune completition| 
-|7|Blink led as long as music plays|
-|8| Accept tunes|
+|1|hold sticks|![](https://howtomechatronics.com/wp-content/uploads/2020/10/SCARA-Robot-3D-Model.jpg)|![](
+|2|move sticks horizontally and up and down|![](https://5.imimg.com/data5/RS/VZ/DS/SELLER-1089984/stepper-motor-500x500.jpg)|
+|3|Identify length of xylophone|![](https://hackster.imgix.net/uploads/attachments/1110572/_yN0cJOpsQ9.blob?auto=compress%2Cformat&w=600&h=450&fit=min)|
+|4|Display tunes| ![](https://lh3.googleusercontent.com/proxy/ocF_p0rMur__PFq2H4kqb14Wcx42RY3EJkmIN_Syh3fxIuVTbVyd61z9y_3xW0GoGNqoe33HyTfKDJWRD_jj45anV451MXxBxLDClwia4EzNxQYa3IXyi3NNBAWUjnQ)|
+|5|Start & Stop playing|![](https://5.imimg.com/data5/SELLER/Default/2021/1/OZ/ET/TE/48857791/electrical-products-500x500.jpg)|
+|6|alert user on tune completition| ![](https://www.electgo.com/wp-content/uploads/2019/10/Timers-circuits-have-different-applications-in-different-systems.jpg)|
+|7|Blink led as long as music plays|![](https://circuitdigest.com/sites/default/files/projectimage_mic/Arduino-Light-Sensor-Circuit-using-LDR.jpg)|
+|8| Accept tunes|![](https://i.pinimg.com/originals/7c/19/83/7c1983ff172770f79bf54764b3505552.png)|
 
 
 
