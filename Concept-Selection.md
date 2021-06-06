@@ -47,8 +47,9 @@
 |	|Ease of Use          | -8      |Displaying tunes using sticker is easier than using mobile app|
 |	|Portability          |  7	|Easy to move|
 |	|Use of Standard Parts|  0	|	|
-|	|Cost                 | -5      |	|
+|	|Cost                 | -5      |scara arms are costlier than delta arms|
 
 
 
 ## Selected Design Drawing
+
