@@ -45,7 +45,7 @@
 |	|Cost                 |	---     |---	|
 |4	|Safety               |	10      |No sharp edges and holes|
 |	|Ease of Use          | -8      |Displaying tunes using sticker is easier than using mobile app|
-|	|Portability          |  7	|       |
+|	|Portability          |  7	|Easy to move|
 |	|Use of Standard Parts|  0	|	|
 |	|Cost                 | -5      |	|
 
