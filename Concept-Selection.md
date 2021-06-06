@@ -17,9 +17,9 @@
 |Portability|7|+|+|Datum|+|             
 |Use of standard parts|6|+|-|Datum|0|
 |Cost|5|+|0|Datum|-|
-|Positive score|54|17|--------|17|           
-|Negative score|0|6|--------|13|            
-|Total score|54|11|--------|4|               
+|Positive score||54|17|--------|17|           
+|Negative score||0|6|--------|13|            
+|Total score||54|11|--------|4|               
 
 
 
