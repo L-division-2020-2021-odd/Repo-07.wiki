@@ -58,10 +58,11 @@ SANJANA
 ![](https://user-images.githubusercontent.com/83570351/120899198-16f68180-c64c-11eb-881d-cf2e49730b7c.png)
 
 
-### Design 3 : Using stepper motor.
-VIKAS
-![](https://user-images.githubusercontent.com/83570351/120926393-46fc5e00-c6fa-11eb-902e-37e3f86a23bf.jpeg)
-
-### Design 4 : Using delta arm.
+### Design 3 : Using delta arm.
 VAISHNAVI
 ![](https://user-images.githubusercontent.com/83570351/120899385-1a3e3d00-c64d-11eb-9b56-4dc8d605c50a.png)
+
+
+### Design 4 : Using stepper motor.
+VIKAS
+![](https://user-images.githubusercontent.com/83570351/120926393-46fc5e00-c6fa-11eb-902e-37e3f86a23bf.jpeg)
