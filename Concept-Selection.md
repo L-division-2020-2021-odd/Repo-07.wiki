@@ -28,26 +28,26 @@
 
 |Design No.|Objective	|Score Allocated |	Justification for the Score|
 |----------|------------|----------------|---------------------------------|
-|1	|Safety               | 	|	|
-|	|Ease of Use	      | 	|       |
-|	|Portability	      | 	|       |
-|	|Use of Standard Parts| 	|	|
-|	|Cost                 |	        |	|
-|2	|Safety               |	        |	|
-|	|Ease of Use          |	        |	|
-|	|Portability          |	        |	|
-|	|Use of Standard Parts| 	|	|
-|	|Cost                 |	        |	|
-|3	|Safety               | 	|	|
-|	|Ease of Use          |	        |	|
-|	|Portability          |	        |	|
-|	|Use of Standard Parts| 	|	|
-|	|Cost                 |	        |	|
-|4	|Safety               |	        |	|
-|	|Ease of Use          |	        |	|
-|	|Portability          |	        |	|
-|	|Use of Standard Parts| 	|	|
-|	|Cost                 |	        |	|
+|1	|Safety               | 20	|	|
+|	|Ease of Use	      | 16	|       |
+|	|Portability	      | 7	|       |
+|	|Use of Standard Parts| 6	|	|
+|	|Cost                 |	5       |	|
+|2	|Safety               |10       |	|
+|	|Ease of Use          |0        |	|
+|	|Portability          |	 7      |	|
+|	|Use of Standard Parts| -6	|	|
+|	|Cost                 |	 0      |	|
+|3	|Safety               | ---	|	|
+|	|Ease of Use          |	---     |	|
+|	|Portability          | ---     |	|
+|	|Use of Standard Parts| ---	|	|
+|	|Cost                 |	---     |	|
+|4	|Safety               |	10      |	|
+|	|Ease of Use          |-8       |	|
+|	|Portability          |7	|       |
+|	|Use of Standard Parts| 0	|	|
+|	|Cost                 |-5       |	|
 
 
 
