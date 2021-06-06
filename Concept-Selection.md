@@ -33,21 +33,21 @@
 |	|Portability	      | 7	|       |
 |	|Use of Standard Parts| 6	|	|
 |	|Cost                 |	5       |	|
-|2	|Safety               |10       |	|
-|	|Ease of Use          |0        |	|
-|	|Portability          |	 7      |	|
+|2	|Safety               | 10      |	|
+|	|Ease of Use          | 0       |	|
+|	|Portability          |	7       |	|
 |	|Use of Standard Parts| -6	|	|
-|	|Cost                 |	 0      |	|
+|	|Cost                 |	0       |	|
 |3	|Safety               | ---	|	|
 |	|Ease of Use          |	---     |	|
 |	|Portability          | ---     |	|
 |	|Use of Standard Parts| ---	|	|
 |	|Cost                 |	---     |	|
 |4	|Safety               |	10      |	|
-|	|Ease of Use          |-8       |	|
-|	|Portability          |7	|       |
-|	|Use of Standard Parts| 0	|	|
-|	|Cost                 |-5       |	|
+|	|Ease of Use          | -8      |	|
+|	|Portability          |  7	|       |
+|	|Use of Standard Parts|  0	|	|
+|	|Cost                 | -5      |	|
 
 
 
