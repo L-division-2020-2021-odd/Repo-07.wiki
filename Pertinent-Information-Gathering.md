@@ -114,8 +114,9 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 ![](https://images-na.ssl-images-amazon.com/images/I/61qCs3Mok6L._SY355_.jpg)
 ### * It is used to select the tune he wants to play in the programed tunes.
 
-##|Sr.no|Components|Cost|
-  |-----|----------|----|
+|Sr.no|Components|Cost|
+|-----|----------|----|
+|1|Solenoid|500|
 
 
 
