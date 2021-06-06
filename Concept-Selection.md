@@ -16,7 +16,7 @@
 |Ease of use|8|++|0|Datum|+|            
 |Portability|7|+|+|Datum|+|             
 |Use of standard parts|6|+|-|Datum|0|
-|Cost|5|||Datum||
+|Cost|5|+|-|Datum||
 |Positive score||||           
 |Negative score||||            
 |Total score||||               
