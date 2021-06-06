@@ -82,7 +82,7 @@ Music is all around us, and the soundscapes created by its notes and tones can e
 
 ### Details about the components:
 
-### 1.Arm of bot using solenoid:
+## 1.Arm of bot using solenoid:
 ![](https://hackaday.com/wp-content/uploads/2010/12/solenoid-xylophone.jpg?w=600&h=450)
   ### Used to hold the sticks and also used to hit the xylophone.
 
