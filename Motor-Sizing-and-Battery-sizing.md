@@ -60,4 +60,4 @@ Required Adapters for our course project are:
 
 •12V,1A
 
-•2V,2A
+•2V,1A
