@@ -19,6 +19,7 @@
   T=(1.04468*6)/9.8
 
   T=0.6396kg-cm
+  ## FOS: 1.2
   Total torque = FOS*T
                = 1.2*0.6396 
                = 0.76752kg-cm
@@ -30,9 +31,9 @@ Our bot requires 0.76752kg-cm of torque for movement of sticks, so we can go for
 |Srno.|Components|Capacity|Quantity|Total capacity|
 |-----|----------|--------|--------|--------------|
 |1.|Servo motor|5V,650mA|7|4550mA|
-|2.|Arduino|UNO|5V,100mA|1|100mA|
+|2.|Arduino UNO|5V,100mA|1|100mA|
 |3.|LCD|5V,1mA|1|1mA|
-|4.|LED2V,18mA|1|18mA|
+|4.|LED|2V,18mA|1|18mA|
 |5.|keypad|12V,30mA|1|30mA|
 |6.|Switch|240V,3A|1|3A|
 
