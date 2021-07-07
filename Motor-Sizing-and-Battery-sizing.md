@@ -7,12 +7,17 @@
       **Density*Volume**= 106.6g = 0.1066kg
 ## Force required for up and down movement of stick is:
 **F=w*g**
-F=0.1066*9.8
-F=1.04468kg-ms^-2
+
+ F=0.1066*9.8
+
+ F=1.04468kg-ms^-2
+
 ## Radius is r=6cm
   Torque for motor required is:
   **T=F*r/9.8**
+
   T=(1.04468*6)/9.8
+
   T=0.6396kg-cm
   Total torque = FOS*T
                = 1.2*0.6396 
