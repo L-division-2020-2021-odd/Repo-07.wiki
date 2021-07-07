@@ -21,10 +21,10 @@
   T=0.6396kg-cm
   ## FOS: 1.2
   Total torque = FOS*T
-               = 1.2*0.6396 
+               = 1.2 * 0.6396 
                = 0.76752kg-cm
 
-Our bot requires 0.76752kg-cm of torque for movement of sticks, so we can go for Tower Pro SG – 90 with 1.8Kg-cm.
+## Our bot requires 0.76752kg-cm of torque for movement of sticks, so we can go for **Tower Pro SG – 90** with 1.8Kg-cm.
  
  # BATTERY SIZING
 
@@ -40,6 +40,9 @@ Our bot requires 0.76752kg-cm of torque for movement of sticks, so we can go for
 ## FOS: 1.2
 (Including FOS)
 Required Adapters: 
+
 •5V,6A
+
 •12V,1A
+
 •2V,2A
