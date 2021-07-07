@@ -37,9 +37,24 @@
 |5.|keypad|12V,30mA|1|30mA|
 |6.|Switch|240V,3A|1|3A|
 
+
+### Total Rating :
+|Voltage rating|Current rating|
+|--------------|--------------|
+|5V|4651mA|
+|12V|30mA|
+|2V|18mA|
+
+## Including Factor of safety
+|Voltage rating|Current rating|
+|--------------|--------------|
+|5V|5581.2mA|
+|12V|36mA|
+|2V|21.6mA|
+
 ## FOS: 1.2
 (Including FOS)
-Required Adapters: 
+Required Adapters for our course project are: 
 
 •5V,6A
 
