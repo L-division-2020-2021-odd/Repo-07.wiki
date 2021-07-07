@@ -2,7 +2,7 @@
 ### Density of acrylic: 
  1.185g/cm(cubic)
 ### Volume:
- **L*B*H**=12cm*5cm*1.5cm=90cm(cubic)
+ **L*B*H**=12cm * 5cm * 1.5cm=90cm(cubic)
 ### Mass:
 **Density*Volume**= 106.6g = 0.1066kg
 ## Force required for up and down movement of stick is:
