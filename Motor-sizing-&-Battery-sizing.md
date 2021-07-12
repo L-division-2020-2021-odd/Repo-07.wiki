@@ -16,7 +16,7 @@
   Torque for motor required is:
   **T=F*r/9.8**
 
-  T=(1.04468*6)/9.8
+  T=(1.04468*6)/g
 
   T=0.6396kg-cm
   ## FOS: 1.2
