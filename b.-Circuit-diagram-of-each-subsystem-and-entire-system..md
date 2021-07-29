@@ -1,6 +1,6 @@
 
 
-# 3.**Sub system wise circuit diagram**
+# **Sub system wise circuit diagram**
 ## 1.* User-Interaction unit
 ![](https://user-images.githubusercontent.com/83570351/124772512-b95e9900-df59-11eb-848a-fda58149c2ab.jpeg)
 ## 2.* Indication unit
