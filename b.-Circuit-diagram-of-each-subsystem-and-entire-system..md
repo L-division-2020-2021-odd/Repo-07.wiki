@@ -8,3 +8,6 @@
 ## 3. * Casing unit
 ![](https://user-images.githubusercontent.com/83596888/124790304-abfcdb00-df68-11eb-89b9-ecbdd3530252.png)
 
+### 3. Circuit of entire sysytem.
+![](https://user-images.githubusercontent.com/83596888/124779563-84554500-df5f-11eb-9f7a-2f21edd2dcd2.png)
+
