@@ -1,4 +1,4 @@
-# **Welcome to Team 07 repository.**__
+# Welcome to Team 07 repository
 
 ## XYLOPHONE BOT
 
