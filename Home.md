@@ -1,6 +1,6 @@
-**Welcome to the team 7 Repository.**__
+# **Welcome to the Team 07 repository.**__
 
-# **STUDENT DETAILS** :
+## **STUDENT DETAILS** :
    |SI.NO|STUDENT NAME|STUDENT USN|ROLL NO.|MOBILE NO.|
    |-----|------------|-----------|--------|----------|
    |1|Amit|01fe20bcs029|1224|7259776308|
