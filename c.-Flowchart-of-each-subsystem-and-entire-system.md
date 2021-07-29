@@ -1,4 +1,4 @@
-###**Sub system wise Flow chart**
+### Flow chart of each subsystem
 ## 1.* Xylophone playing unit
 ![](https://user-images.githubusercontent.com/83570351/124763661-d8f1c380-df51-11eb-8629-721c1838fa0d.jpeg)
 ## 2.* User-Interaction unit
