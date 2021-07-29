@@ -1,6 +1,6 @@
 
 
-# Sub system wise circuit diagram
+# Circuit diagram of each subsystem
 ## 1.* User-Interaction unit
 ![](https://user-images.githubusercontent.com/83570351/124772512-b95e9900-df59-11eb-848a-fda58149c2ab.jpeg)
 ## 2.* Indication unit
@@ -8,6 +8,6 @@
 ## 3. * Casing unit
 ![](https://user-images.githubusercontent.com/83596888/124790304-abfcdb00-df68-11eb-89b9-ecbdd3530252.png)
 
-# Circuit of entire system.
+# Circuit of the entire system
 ![](https://user-images.githubusercontent.com/83596888/124779563-84554500-df5f-11eb-9f7a-2f21edd2dcd2.png)
 
