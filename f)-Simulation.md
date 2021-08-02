@@ -4,5 +4,5 @@ Circuit gif :
 https://drive.google.com/file/d/1i86REIPfC4PVqHwUpYeuUu1uJdPHYNmP/view?usp=sharing
 
 3D Model GIF
-![](https://user-images.githubusercontent.com/83638592/127888578-b997aa76-26ee-4c86-94f6-09aee4ecc6ce.mp4)
+![](https://user-images.githubusercontent.com/83638592/127888578-b997aa76-26ee-4c86-94f6-09aee4ecc6ce.gif)
 
